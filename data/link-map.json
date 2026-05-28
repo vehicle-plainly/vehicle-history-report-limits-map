@@ -1,0 +1,48 @@
+{
+  "website": [
+    {
+      "url": "https://www.vehicleplainly.com/vin-lookup",
+      "anchor": "Vehicle Plainly VIN lookup guides",
+      "path": "/vin-lookup"
+    },
+    {
+      "url": "https://www.vehicleplainly.com/used-car-history",
+      "anchor": "Vehicle Plainly used car research guides",
+      "path": "/used-car-history"
+    },
+    {
+      "url": "https://www.vehicleplainly.com/vehicle-history-report",
+      "anchor": "vehicle history report guide on Vehicle Plainly",
+      "path": "/vehicle-history-report"
+    },
+    {
+      "url": "https://www.vehicleplainly.com/vehicle-title-check",
+      "anchor": "Vehicle Plainly title brand guides",
+      "path": "/vehicle-title-check"
+    },
+    {
+      "url": "https://www.vehicleplainly.com/odometer-reading",
+      "anchor": "odometer guide on Vehicle Plainly",
+      "path": "/odometer-reading"
+    }
+  ],
+  "github": [
+    {
+      "url": "https://github.com/vehicle-plainly/vehicle-plainly-resources",
+      "anchor": "central hub"
+    },
+    {
+      "url": "https://github.com/vehicle-plainly/vin-lookup-education-map",
+      "anchor": "vin-lookup-education-map"
+    },
+    {
+      "url": "https://github.com/vehicle-plainly/title-brand-education-map",
+      "anchor": "title-brand-education-map"
+    },
+    {
+      "url": "https://github.com/vehicle-plainly/odometer-records-research-map",
+      "anchor": "odometer-records-research-map"
+    }
+  ],
+  "official": []
+}

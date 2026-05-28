@@ -1,0 +1,11 @@
+{
+  "name": "vehicle-history-report-limits-map",
+  "description": "Vehicle history report limits, used car history research, and title check context from Vehicle Plainly.",
+  "aboutUrl": "https://www.vehicleplainly.com",
+  "topics": [
+    "vehicle-history",
+    "vin-lookup",
+    "title-check",
+    "vehicleplainly"
+  ]
+}
